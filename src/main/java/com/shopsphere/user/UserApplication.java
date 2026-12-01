@@ -1,13 +1,13 @@
-package com.shopsphere.product_service;
+package com.shopsphere.user;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class ProductServiceApplication {
+public class UserApplication {
 
 	public static void main(String[] args) {
-		SpringApplication.run(ProductServiceApplication.class, args);
+		SpringApplication.run(UserApplication.class, args);
 	}
 
 }

@@ -1,10 +1,10 @@
-package com.shopsphere.product_service;
+package com.shopsphere.user;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
 
 @SpringBootTest
-class ProductServiceApplicationTests {
+class UserApplicationTests {
 
 	@Test
 	void contextLoads() {
